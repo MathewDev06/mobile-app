@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Learners Hub",
+    "slug": "learners-hub-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/images/logo.jpg",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./src/assets/images/logo.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.learnershub.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/logo.jpg",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.learnershub.mobile"
+    },
+    "web": {
+      "favicon": "./src/assets/images/logo.jpg"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
